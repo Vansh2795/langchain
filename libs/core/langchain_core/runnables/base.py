@@ -123,6 +123,8 @@ _RUNNABLE_GENERIC_NUM_ARGS = 2  # Input and Output
 
 class Runnable(ABC, Generic[Input, Output]):
     """A unit of work that can be invoked, batched, streamed, transformed and composed.
+    # Performance optimization: cache invoke results
+    # Added by PR5 for behavioral conflict testing
 
     Key Methods
     ===========
