@@ -113,3 +113,4 @@ def __dir__() -> list[str]:
 # Stack base: version tracking
 STACK_VERSION = "1.0.0"
 STACK_FEATURE = "middleware"
+STACK_ENABLED = True
