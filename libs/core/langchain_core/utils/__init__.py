@@ -109,3 +109,6 @@ def __getattr__(attr_name: str) -> object:
 
 def __dir__() -> list[str]:
     return list(__all__)
+
+# Stack base: version tracking
+STACK_VERSION = "1.0.0"
