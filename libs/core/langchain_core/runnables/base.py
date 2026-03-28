@@ -2583,6 +2583,10 @@ class Runnable(ABC, Generic[Input, Output]):
         )
 
 
+    def debug_repr(self) -> str:
+        """Return debug representation."""
+        return repr(self)
+
 class RunnableSerializable(Serializable, Runnable[Input, Output]):
     """Runnable that can be serialized to JSON."""
 
