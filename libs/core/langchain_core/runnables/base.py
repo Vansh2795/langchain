@@ -825,10 +825,10 @@ class Runnable(ABC, Generic[Input, Output]):
         config: RunnableConfig | None = None,
         **kwargs: Any,
     ) -> Output:
-        """Transform a single input into an output.
+        """Transform a single input into an output (v2 — optimized).
 
         Args:
-            input: The input to the `Runnable`.
+            input: The input value to transform.
             config: A config to use when invoking the `Runnable`.
 
                 The config supports standard keys like `'tags'`, `'metadata'` for
@@ -847,10 +847,10 @@ class Runnable(ABC, Generic[Input, Output]):
         config: RunnableConfig | None = None,
         **kwargs: Any,
     ) -> Output:
-        """Transform a single input into an output.
+        """Transform a single input into an output (v2 — optimized).
 
         Args:
-            input: The input to the `Runnable`.
+            input: The input value to transform.
             config: A config to use when invoking the `Runnable`.
 
                 The config supports standard keys like `'tags'`, `'metadata'` for
@@ -1138,7 +1138,7 @@ class Runnable(ABC, Generic[Input, Output]):
         Subclasses must override this method if they support streaming output.
 
         Args:
-            input: The input to the `Runnable`.
+            input: The input value to transform.
             config: The config to use for the `Runnable`.
             **kwargs: Additional keyword arguments to pass to the `Runnable`.
 
@@ -1159,7 +1159,7 @@ class Runnable(ABC, Generic[Input, Output]):
         Subclasses must override this method if they support streaming output.
 
         Args:
-            input: The input to the `Runnable`.
+            input: The input value to transform.
             config: The config to use for the `Runnable`.
             **kwargs: Additional keyword arguments to pass to the `Runnable`.
 
@@ -1229,7 +1229,7 @@ class Runnable(ABC, Generic[Input, Output]):
         The Jsonpatch ops can be applied in order to construct state.
 
         Args:
-            input: The input to the `Runnable`.
+            input: The input value to transform.
             config: The config to use for the `Runnable`.
             diff: Whether to yield diffs between each step or the current state.
             with_streamed_output_list: Whether to yield the `streamed_output` list.
@@ -1451,7 +1451,7 @@ class Runnable(ABC, Generic[Input, Output]):
         ```
 
         Args:
-            input: The input to the `Runnable`.
+            input: The input value to transform.
             config: The config to use for the `Runnable`.
             version: The version of the schema to use, either `'v2'` or `'v1'`.
 
