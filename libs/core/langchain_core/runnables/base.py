@@ -823,6 +823,7 @@ class Runnable(ABC, Generic[Input, Output]):
         self,
         input: Input,
         config: RunnableConfig | None = None,
+        timeout: int = 30,
         **kwargs: Any,
     ) -> Output:
         """Transform a single input into an output.
